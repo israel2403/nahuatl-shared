@@ -1,0 +1,25 @@
+{
+  "data": {
+    "type": "users",
+    "id": "11111111-2222-4333-8444-555555555555",
+    "attributes": {
+      "fullname": "Synthetic test account",
+      "email": "fixture@example.invalid",
+      "roles": [
+        "CONTRIBUTOR"
+      ],
+      "status": "ACTIVE",
+      "defaultVariant": "zongolica-ver",
+      "createdAt": "2026-12-07T23:15:05Z"
+    },
+    "meta": {
+      "version": 3
+    },
+    "links": {
+      "self": "/api/v1/users/11111111-2222-4333-8444-555555555555"
+    }
+  },
+  "jsonapi": {
+    "version": "1.1"
+  }
+}

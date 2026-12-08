@@ -1,0 +1,13 @@
+{
+  "errors": [
+    {
+      "status": "400",
+      "code": "INVALID_DOCUMENT",
+      "title": "Registration request rejected",
+      "detail": "Invalid registration document."
+    }
+  ],
+  "jsonapi": {
+    "version": "1.1"
+  }
+}

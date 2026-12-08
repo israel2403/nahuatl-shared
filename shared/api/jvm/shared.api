@@ -1,0 +1,971 @@
+public final class mx/edu/orizaba/nahuatlcorpus/shared/SharedLibrary {
+	public static final field CONTRACT_VERSION I
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/SharedLibrary;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/CategoryAttributes {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/api/CategoryAttributes$Companion;
+	public fun <init> (Ljava/lang/String;IZ)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()I
+	public final fun component3 ()Z
+	public final fun copy (Ljava/lang/String;IZ)Lmx/edu/orizaba/nahuatlcorpus/shared/api/CategoryAttributes;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/api/CategoryAttributes;Ljava/lang/String;IZILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/CategoryAttributes;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getActive ()Z
+	public final fun getLabelEs ()Ljava/lang/String;
+	public final fun getSortOrder ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class mx/edu/orizaba/nahuatlcorpus/shared/api/CategoryAttributes$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/api/CategoryAttributes$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/CategoryAttributes;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lmx/edu/orizaba/nahuatlcorpus/shared/api/CategoryAttributes;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/CategoryAttributes$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes$Companion;
+	public fun <init> (Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleaningStatus;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Double;)V
+	public synthetic fun <init> (Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleaningStatus;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Double;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleaningStatus;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Ljava/lang/Double;
+	public final fun copy (Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleaningStatus;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Double;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleaningStatus;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Double;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getMethod ()Ljava/lang/String;
+	public final fun getMethodVersion ()Ljava/lang/String;
+	public final fun getSnrGainDb ()Ljava/lang/Double;
+	public final fun getStatus ()Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleaningStatus;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class mx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/CleaningStatus : java/lang/Enum {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleaningStatus$Companion;
+	public static final field DONE Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleaningStatus;
+	public static final field FAILED Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleaningStatus;
+	public static final field PENDING Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleaningStatus;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleaningStatus;
+	public static fun values ()[Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleaningStatus;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/CleaningStatus$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/ContributionAttributes {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/api/ContributionAttributes$Companion;
+	public fun <init> (Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind;Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus;)V
+	public synthetic fun <init> (Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind;Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind;
+	public final fun component10 ()Ljava/lang/String;
+	public final fun component11 ()Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Ljava/lang/String;
+	public final fun component6 ()Ljava/lang/String;
+	public final fun component7 ()Ljava/lang/String;
+	public final fun component8 ()Ljava/lang/String;
+	public final fun component9 ()Ljava/lang/String;
+	public final fun copy (Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind;Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/ContributionAttributes;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/api/ContributionAttributes;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind;Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/ContributionAttributes;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDeviceInfo ()Ljava/lang/String;
+	public final fun getKind ()Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind;
+	public final fun getKnownWord ()Ljava/lang/String;
+	public final fun getKnownWordMeaning ()Ljava/lang/String;
+	public final fun getNahuatlText ()Ljava/lang/String;
+	public final fun getNotes ()Ljava/lang/String;
+	public final fun getPublicCode ()Ljava/lang/String;
+	public final fun getRecordedAt ()Ljava/lang/String;
+	public final fun getSpanishText ()Ljava/lang/String;
+	public final fun getStatus ()Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus;
+	public final fun getTranslationState ()Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class mx/edu/orizaba/nahuatlcorpus/shared/api/ContributionAttributes$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/api/ContributionAttributes$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/ContributionAttributes;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lmx/edu/orizaba/nahuatlcorpus/shared/api/ContributionAttributes;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/ContributionAttributes$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/ResourcesKt {
+	public static final fun contributionId (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceObject;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+	public static final fun sessionUserId (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceObject;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+	public static final fun toDraft (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceObject;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+	public static final fun toResource-_N-5h8A (Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionDraft;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceObject;
+	public static synthetic fun toResource-_N-5h8A$default (Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionDraft;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceObject;
+	public static final fun toTakeKey (Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+	public static final fun userId (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceObject;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+	public static final fun withTakeKey (Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes;Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeKey;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/SessionAttributes {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/api/SessionAttributes$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/SessionAttributes;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/api/SessionAttributes;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/SessionAttributes;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAccessToken ()Ljava/lang/String;
+	public final fun getAccessTokenExpiresAt ()Ljava/lang/String;
+	public final fun getRefreshToken ()Ljava/lang/String;
+	public final fun getRefreshTokenExpiresAt ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class mx/edu/orizaba/nahuatlcorpus/shared/api/SessionAttributes$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/api/SessionAttributes$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/SessionAttributes;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lmx/edu/orizaba/nahuatlcorpus/shared/api/SessionAttributes;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/SessionAttributes$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes$Companion;
+	public fun <init> (ILjava/lang/String;JIDZLjava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;)V
+	public synthetic fun <init> (ILjava/lang/String;JIDZLjava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()J
+	public final fun component4 ()I
+	public final fun component5 ()D
+	public final fun component6 ()Z
+	public final fun component7 ()Ljava/lang/String;
+	public final fun component8 ()Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;
+	public final fun copy (ILjava/lang/String;JIDZLjava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes;ILjava/lang/String;JIDZLjava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCleaned ()Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;
+	public final fun getClipped ()Z
+	public final fun getDurationMs ()J
+	public final fun getNumber ()I
+	public final fun getPeakDbfs ()D
+	public final fun getSampleRate ()I
+	public final fun getSha256 ()Ljava/lang/String;
+	public final fun getUploadedAt ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class mx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/TakeKey {
+	public synthetic fun <init> (ILjava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-qiM0MGg ()I
+	public final fun component2-1-7v37o ()Ljava/lang/String;
+	public final fun copy-ZSsKXh8 (ILjava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeKey;
+	public static synthetic fun copy-ZSsKXh8$default (Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeKey;ILjava/lang/String;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeKey;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getNumber-qiM0MGg ()I
+	public final fun getSha256-1-7v37o ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/UserAttributes {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/api/UserAttributes$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/util/List;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Ljava/lang/String;
+	public final fun component6 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/UserAttributes;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/api/UserAttributes;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/UserAttributes;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCreatedAt ()Ljava/lang/String;
+	public final fun getDefaultVariant ()Ljava/lang/String;
+	public final fun getEmail ()Ljava/lang/String;
+	public final fun getFullname ()Ljava/lang/String;
+	public final fun getRoles ()Ljava/util/List;
+	public final fun getStatus ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class mx/edu/orizaba/nahuatlcorpus/shared/api/UserAttributes$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/api/UserAttributes$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/UserAttributes;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lmx/edu/orizaba/nahuatlcorpus/shared/api/UserAttributes;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/UserAttributes$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/VariantAttributes {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/api/VariantAttributes$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;IZ)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()I
+	public final fun component4 ()Z
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;IZ)Lmx/edu/orizaba/nahuatlcorpus/shared/api/VariantAttributes;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/api/VariantAttributes;Ljava/lang/String;Ljava/lang/String;IZILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/VariantAttributes;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getActive ()Z
+	public final fun getLabelEs ()Ljava/lang/String;
+	public final fun getRegion ()Ljava/lang/String;
+	public final fun getSortOrder ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class mx/edu/orizaba/nahuatlcorpus/shared/api/VariantAttributes$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/api/VariantAttributes$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/VariantAttributes;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lmx/edu/orizaba/nahuatlcorpus/shared/api/VariantAttributes;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/api/VariantAttributes$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/audio/WavFormat {
+	public fun <init> (III)V
+	public synthetic fun <init> (IIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun copy (III)Lmx/edu/orizaba/nahuatlcorpus/shared/audio/WavFormat;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/audio/WavFormat;IIIILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/audio/WavFormat;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBitsPerSample ()I
+	public final fun getChannels ()I
+	public final fun getSampleRate ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/audio/WavInfo {
+	public fun <init> (Lmx/edu/orizaba/nahuatlcorpus/shared/audio/WavFormat;JJJ)V
+	public final fun component1 ()Lmx/edu/orizaba/nahuatlcorpus/shared/audio/WavFormat;
+	public final fun component2 ()J
+	public final fun component3 ()J
+	public final fun component4 ()J
+	public final fun copy (Lmx/edu/orizaba/nahuatlcorpus/shared/audio/WavFormat;JJJ)Lmx/edu/orizaba/nahuatlcorpus/shared/audio/WavInfo;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/audio/WavInfo;Lmx/edu/orizaba/nahuatlcorpus/shared/audio/WavFormat;JJJILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/audio/WavInfo;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDataOffset ()J
+	public final fun getDataSize ()J
+	public final fun getDurationMs ()J
+	public final fun getFormat ()Lmx/edu/orizaba/nahuatlcorpus/shared/audio/WavFormat;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/audio/WavParser {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/audio/WavParser;
+	public final fun parse (Lkotlinx/io/Source;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/audio/WavWriter {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/audio/WavWriter$Companion;
+	public synthetic fun <init> (Lmx/edu/orizaba/nahuatlcorpus/shared/audio/WavFormat;Lkotlinx/io/Sink;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun appendFrames ([S)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+	public final fun finish ()Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/audio/WavWriter$Companion {
+	public final fun repairHeader (Lkotlinx/io/Source;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+	public final fun start (Lmx/edu/orizaba/nahuatlcorpus/shared/audio/WavFormat;Lkotlinx/io/Sink;Lkotlin/jvm/functions/Function1;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionDraft {
+	public fun <init> (Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind;Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> (Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind;Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Ljava/lang/String;
+	public final fun component6 ()Ljava/lang/String;
+	public final fun component7 ()Ljava/lang/String;
+	public final fun component8 ()Ljava/lang/String;
+	public final fun component9 ()Ljava/lang/String;
+	public final fun copy (Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind;Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionDraft;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionDraft;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind;Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionDraft;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCategoryCode ()Ljava/lang/String;
+	public final fun getKind ()Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind;
+	public final fun getKnownWord ()Ljava/lang/String;
+	public final fun getKnownWordMeaning ()Ljava/lang/String;
+	public final fun getNahuatlText ()Ljava/lang/String;
+	public final fun getNotes ()Ljava/lang/String;
+	public final fun getSpanishText ()Ljava/lang/String;
+	public final fun getTranslationState ()Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;
+	public final fun getVariantCode ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionDraftValidator {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionDraftValidator;
+	public final fun validate (Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionDraft;)Ljava/util/List;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionId {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionId$Companion;
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionId;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionId$Companion {
+	public final fun parse (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind : java/lang/Enum {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind$Companion;
+	public static final field PHRASE Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind;
+	public static final field WORD Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind;
+	public static fun values ()[Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKind$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionKt {
+	public static final field MAX_TAKE_BYTES I
+	public static final field MAX_TAKE_MS I
+	public static final field MIN_TAKE_MS I
+	public static final field REQUIRED_TAKES I
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus : java/lang/Enum {
+	public static final field APPROVED Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus;
+	public static final field CORRECTION_REQUESTED Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus;
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus$Companion;
+	public static final field IN_REVIEW Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus;
+	public static final field RECEIVING Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus;
+	public static final field REJECTED Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus;
+	public static final field SUBMITTED Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus;
+	public final fun canTransitionTo (Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus;)Z
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public final fun transitionTo (Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+	public static fun valueOf (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus;
+	public static fun values ()[Lmx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/ContributionStatus$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/FieldViolation {
+	public fun <init> (Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public final fun copy (Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;)Lmx/edu/orizaba/nahuatlcorpus/shared/domain/FieldViolation;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/domain/FieldViolation;Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/domain/FieldViolation;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCode ()Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public final fun getPointer ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/NahuatlNormalizer {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/domain/NahuatlNormalizer;
+	public final fun normalize (Ljava/lang/String;)Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/Role : java/lang/Enum {
+	public static final field ADMIN Lmx/edu/orizaba/nahuatlcorpus/shared/domain/Role;
+	public static final field CONTRIBUTOR Lmx/edu/orizaba/nahuatlcorpus/shared/domain/Role;
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/domain/Role$Companion;
+	public static final field SPECIALIST Lmx/edu/orizaba/nahuatlcorpus/shared/domain/Role;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/domain/Role;
+	public static fun values ()[Lmx/edu/orizaba/nahuatlcorpus/shared/domain/Role;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/Role$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/Sha256 {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/domain/Sha256$Companion;
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/domain/Sha256;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public static final fun toBase64-impl (Ljava/lang/String;)Ljava/lang/String;
+	public static final fun toByteArray-impl (Ljava/lang/String;)[B
+	public static final fun toContentDigest-impl (Ljava/lang/String;)Ljava/lang/String;
+	public static final fun toHex-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/Sha256$Companion {
+	public final fun compute (Lkotlinx/io/Source;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+	public final fun fromBase64 (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+	public final fun fromBytes ([B)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+	public final fun fromHex (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+	public final fun parseContentDigest (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/TakeNumber {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TakeNumber$Companion;
+	public static final synthetic fun box-impl (I)Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TakeNumber;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (ILjava/lang/Object;)Z
+	public static final fun equals-impl0 (II)Z
+	public final fun getValue ()I
+	public fun hashCode ()I
+	public static fun hashCode-impl (I)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (I)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()I
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/TakeNumber$Companion {
+	public final fun of (I)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState : java/lang/Enum {
+	public static final field COMPLETE Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState$Companion;
+	public static final field PARTIAL Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;
+	public static final field PENDING Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;
+	public static fun values ()[Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/UserId {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/domain/UserId$Companion;
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/domain/UserId;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/UserId$Companion {
+	public final fun parse (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+}
+
+public abstract interface class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Companion;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Companion {
+	public final fun from-moChb0s (ILmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiDocument;Lkotlin/time/Duration;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Conflict : mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure {
+	public fun <init> (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;Lkotlinx/serialization/json/JsonObject;)V
+	public final fun component1 ()Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public final fun component2 ()Lkotlinx/serialization/json/JsonObject;
+	public final fun copy (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;Lkotlinx/serialization/json/JsonObject;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Conflict;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Conflict;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;Lkotlinx/serialization/json/JsonObject;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Conflict;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCode ()Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public final fun getMeta ()Lkotlinx/serialization/json/JsonObject;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Forbidden : mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure {
+	public fun <init> (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;)V
+	public final fun component1 ()Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public final fun copy (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Forbidden;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Forbidden;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Forbidden;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCode ()Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$NotFound : mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$NotFound;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$RateLimited : mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure {
+	public synthetic fun <init> (Lkotlin/time/Duration;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-FghU774 ()Lkotlin/time/Duration;
+	public final fun copy-BwNAW2A (Lkotlin/time/Duration;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$RateLimited;
+	public static synthetic fun copy-BwNAW2A$default (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$RateLimited;Lkotlin/time/Duration;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$RateLimited;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getRetryAfter-FghU774 ()Lkotlin/time/Duration;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Transient : mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Transient;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Transient;Ljava/lang/String;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Transient;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCause ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Unauthenticated : mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Unauthenticated;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Unexpected : mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure {
+	public fun <init> (ILmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;)V
+	public final fun component1 ()I
+	public final fun component2 ()Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public final fun copy (ILmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Unexpected;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Unexpected;ILmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Unexpected;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCode ()Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public final fun getStatus ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Validation : mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure {
+	public fun <init> (Ljava/util/List;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Validation;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Validation;Ljava/util/List;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Validation;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getErrors ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode : java/lang/Enum {
+	public static final field ACCOUNT_DISABLED Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field AUDIO_CORRUPT Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field AUDIO_FORMAT_UNSUPPORTED Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field AUDIO_SILENT Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field AUDIO_TOO_LONG Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field AUDIO_TOO_SHORT Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field AUTHENTICATION_REQUIRED Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field CLIENT_ID_NOT_SUPPORTED Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode$Companion;
+	public static final field DIGEST_MISMATCH Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field DIGEST_REQUIRED Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field DUPLICATE_EXPRESSION Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field DUPLICATE_TAKE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field EMAIL_ALREADY_REGISTERED Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field INSUFFICIENT_ROLE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field INTERNAL_ERROR Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field INVALID_CREDENTIALS Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field INVALID_DOCUMENT Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field INVALID_REFRESH_TOKEN Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field INVALID_STATE_TRANSITION Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field INVALID_TYPE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field INVALID_VALUE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field MALFORMED_JSON Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field METHOD_NOT_ALLOWED Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field NOT_ACCEPTABLE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field REQUEST_TOO_LARGE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field REQUIRED_FIELD Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field RESOURCE_ALREADY_EXISTS Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field RESOURCE_NOT_FOUND Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field RESOURCE_TYPE_CONFLICT Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field ROLE_ASSIGNMENT_FORBIDDEN Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field SERVICE_UNAVAILABLE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field TAKES_INCOMPLETE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field TOO_MANY_LOGIN_ATTEMPTS Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field TOO_MANY_REQUESTS Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field UNKNOWN_CATEGORY Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field UNKNOWN_VARIANT Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field UNSUPPORTED_FIELD Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field UNSUPPORTED_MEDIA_TYPE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field UNSUPPORTED_QUERY_PARAMETER Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field VERSION_CONFLICT Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public final fun getHttpStatus ()I
+	public final fun getTitle ()Ljava/lang/String;
+	public static fun valueOf (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static fun values ()[Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCodeKt {
+	public static final fun errorCatalogJson ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorObject {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorObject$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource;Lkotlinx/serialization/json/JsonObject;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource;Lkotlinx/serialization/json/JsonObject;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Ljava/lang/String;
+	public final fun component6 ()Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource;
+	public final fun component7 ()Lkotlinx/serialization/json/JsonObject;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource;Lkotlinx/serialization/json/JsonObject;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorObject;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorObject;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource;Lkotlinx/serialization/json/JsonObject;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorObject;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCode ()Ljava/lang/String;
+	public final fun getDetail ()Ljava/lang/String;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getMeta ()Lkotlinx/serialization/json/JsonObject;
+	public final fun getSource ()Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource;
+	public final fun getStatus ()Ljava/lang/String;
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorObject$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorObject$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorObject;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorObject;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorObject$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getHeader ()Ljava/lang/String;
+	public final fun getParameter ()Ljava/lang/String;
+	public final fun getPointer ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/FieldError {
+	public fun <init> (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource;)V
+	public final fun component1 ()Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public final fun component2 ()Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource;
+	public final fun copy (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/FieldError;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/FieldError;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/FieldError;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCode ()Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public final fun getSource ()Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorSource;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiDocument {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiDocument$Companion;
+	public fun <init> ()V
+	public fun <init> (Lkotlinx/serialization/json/JsonElement;Ljava/util/List;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Ljava/util/List;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiVersion;)V
+	public synthetic fun <init> (Lkotlinx/serialization/json/JsonElement;Ljava/util/List;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Ljava/util/List;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiVersion;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lkotlinx/serialization/json/JsonElement;
+	public final fun component2 ()Ljava/util/List;
+	public final fun component3 ()Lkotlinx/serialization/json/JsonObject;
+	public final fun component4 ()Lkotlinx/serialization/json/JsonObject;
+	public final fun component5 ()Ljava/util/List;
+	public final fun component6 ()Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiVersion;
+	public final fun copy (Lkotlinx/serialization/json/JsonElement;Ljava/util/List;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Ljava/util/List;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiVersion;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiDocument;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiDocument;Lkotlinx/serialization/json/JsonElement;Ljava/util/List;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Ljava/util/List;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiVersion;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiDocument;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getData ()Lkotlinx/serialization/json/JsonElement;
+	public final fun getErrors ()Ljava/util/List;
+	public final fun getIncluded ()Ljava/util/List;
+	public final fun getJsonapi ()Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiVersion;
+	public final fun getLinks ()Lkotlinx/serialization/json/JsonObject;
+	public final fun getMeta ()Lkotlinx/serialization/json/JsonObject;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiDocument$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiKt {
+	public static final field JSON_API_MEDIA_TYPE Ljava/lang/String;
+	public static final fun getJsonApiJson ()Lkotlinx/serialization/json/Json;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiVersion {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiVersion$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiVersion;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiVersion;Ljava/lang/String;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiVersion;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getVersion ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiVersion$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiVersion$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiVersion;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiVersion;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/JsonApiVersion$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public abstract interface class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome {
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome$Failure : mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome {
+	public fun <init> (Ljava/lang/Object;)V
+	public final fun component1 ()Ljava/lang/Object;
+	public final fun copy (Ljava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome$Failure;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome$Failure;Ljava/lang/Object;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome$Failure;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getError ()Ljava/lang/Object;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome$Success : mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome {
+	public fun <init> (Ljava/lang/Object;)V
+	public final fun component1 ()Ljava/lang/Object;
+	public final fun copy (Ljava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome$Success;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome$Success;Ljava/lang/Object;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome$Success;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/lang/Object;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/OutcomeKt {
+	public static final fun flatMap (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;Lkotlin/jvm/functions/Function1;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+	public static final fun fold (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;)Ljava/lang/Object;
+	public static final fun getOrNull (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;)Ljava/lang/Object;
+	public static final fun map (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;Lkotlin/jvm/functions/Function1;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Relationship {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Relationship$Companion;
+	public fun <init> ()V
+	public fun <init> (Lkotlinx/serialization/json/JsonElement;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;)V
+	public synthetic fun <init> (Lkotlinx/serialization/json/JsonElement;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lkotlinx/serialization/json/JsonElement;
+	public final fun component2 ()Lkotlinx/serialization/json/JsonObject;
+	public final fun component3 ()Lkotlinx/serialization/json/JsonObject;
+	public final fun copy (Lkotlinx/serialization/json/JsonElement;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Relationship;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Relationship;Lkotlinx/serialization/json/JsonElement;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Relationship;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getData ()Lkotlinx/serialization/json/JsonElement;
+	public final fun getLinks ()Lkotlinx/serialization/json/JsonObject;
+	public final fun getMeta ()Lkotlinx/serialization/json/JsonObject;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Relationship$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceIdentifier {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceIdentifier$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lkotlinx/serialization/json/JsonObject;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lkotlinx/serialization/json/JsonObject;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Lkotlinx/serialization/json/JsonObject;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Lkotlinx/serialization/json/JsonObject;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceIdentifier;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceIdentifier;Ljava/lang/String;Ljava/lang/String;Lkotlinx/serialization/json/JsonObject;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceIdentifier;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getId ()Ljava/lang/String;
+	public final fun getMeta ()Lkotlinx/serialization/json/JsonObject;
+	public final fun getType ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceIdentifier$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceIdentifier$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceIdentifier;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceIdentifier;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceIdentifier$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceObject {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceObject$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;Ljava/util/Map;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;Ljava/util/Map;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/Object;
+	public final fun component4 ()Ljava/util/Map;
+	public final fun component5 ()Lkotlinx/serialization/json/JsonObject;
+	public final fun component6 ()Lkotlinx/serialization/json/JsonObject;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;Ljava/util/Map;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceObject;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceObject;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;Ljava/util/Map;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceObject;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAttributes ()Ljava/lang/Object;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getLinks ()Lkotlinx/serialization/json/JsonObject;
+	public final fun getMeta ()Lkotlinx/serialization/json/JsonObject;
+	public final fun getRelationships ()Ljava/util/Map;
+	public final fun getType ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceObject$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public fun <init> (Lkotlinx/serialization/KSerializer;)V
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceObject;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceObject;)V
+	public final fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ResourceObject$Companion {
+	public final fun serializer (Lkotlinx/serialization/KSerializer;)Lkotlinx/serialization/KSerializer;
+}
+
