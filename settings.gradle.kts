@@ -16,4 +16,5 @@ dependencyResolutionManagement {
     }
 }
 
-include(":shared")
+include(":nahuatl-shared")
+project(":nahuatl-shared").projectDir = file("shared")
