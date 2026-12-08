@@ -6,3 +6,9 @@ local.properties
 *.iml
 .kotlin/
 .DS_Store
+
+# Local agent instructions and plans (not part of the repository)
+CLAUDE.md
+AGENTS.md
+docs/tasks/
+docs/PLAN-*.md
