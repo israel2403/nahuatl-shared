@@ -547,6 +547,190 @@ public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/UserId$Companion {
 	public final fun parse (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
 }
 
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics$Companion;
+	public static final field SILENCE_DB D
+	public fun <init> (DDDDJJ)V
+	public final fun component1 ()D
+	public final fun component2 ()D
+	public final fun component3 ()D
+	public final fun component4 ()D
+	public final fun component5 ()J
+	public final fun component6 ()J
+	public final fun copy (DDDDJJ)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics;DDDDJJILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getClippedRatio ()D
+	public final fun getDurationMs ()J
+	public final fun getPeakDbfs ()D
+	public final fun getRmsDbfs ()D
+	public final fun getSnrDb ()D
+	public final fun getSpeechMs ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics$Companion {
+	public final fun of ([FI)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/Biquad {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/Biquad$Companion;
+	public synthetic fun <init> (DDDDDLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun process ([F)V
+	public final fun reset ()V
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/Biquad$Companion {
+	public final fun highPass (IDD)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/Biquad;
+	public static synthetic fun highPass$default (Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/Biquad$Companion;IDDILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/Biquad;
+	public final fun notch (IDD)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/Biquad;
+	public static synthetic fun notch$default (Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/Biquad$Companion;IDDILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/Biquad;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/CleanedAudio {
+	public fun <init> ([FILmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics;Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics;Ljava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> ([FILmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics;Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()[F
+	public final fun component2 ()I
+	public final fun component3 ()Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics;
+	public final fun component4 ()Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics;
+	public final fun component5 ()Ljava/lang/String;
+	public final fun component6 ()Ljava/lang/String;
+	public final fun copy ([FILmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics;Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics;Ljava/lang/String;Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/CleanedAudio;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/CleanedAudio;[FILmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics;Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/CleanedAudio;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAfter ()Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics;
+	public final fun getBefore ()Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics;
+	public final fun getMethod ()Ljava/lang/String;
+	public final fun getMethodVersion ()Ljava/lang/String;
+	public final fun getSampleRate ()I
+	public final fun getSamples ()[F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/Fft {
+	public fun <init> (I)V
+	public final fun forward ([D[D)V
+	public final fun getSize ()I
+	public final fun inverse ([D[D)V
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/NoiseReducer {
+	public static final field MIN_POWER D
+	public static final field MIN_ROOM_TONE_FRAMES I
+	public fun <init> ()V
+	public fun <init> (Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/NoiseReducer$Settings;)V
+	public synthetic fun <init> (Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/NoiseReducer$Settings;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun reduce ([FI)[F
+	public static synthetic fun reduce$default (Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/NoiseReducer;[FIILjava/lang/Object;)[F
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/NoiseReducer$Settings {
+	public fun <init> ()V
+	public fun <init> (IDDDI)V
+	public synthetic fun <init> (IDDDIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()I
+	public final fun component2 ()D
+	public final fun component3 ()D
+	public final fun component4 ()D
+	public final fun component5 ()I
+	public final fun copy (IDDDI)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/NoiseReducer$Settings;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/NoiseReducer$Settings;IDDDIILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/NoiseReducer$Settings;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAlpha ()D
+	public final fun getFrameSize ()I
+	public final fun getGainFloorDb ()D
+	public final fun getGainSmoothingBins ()I
+	public final fun getQuietFrameFraction ()D
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/Pcm16 {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/Pcm16;
+	public final fun fromFloat ([F)[S
+	public final fun toFloat ([S)[F
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/RecordingQuality : java/lang/Enum {
+	public static final field ACCEPTABLE Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/RecordingQuality;
+	public static final field CLIPPED Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/RecordingQuality;
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/RecordingQuality$Companion;
+	public static final field LOW_VOLUME Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/RecordingQuality;
+	public static final field NOISY Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/RecordingQuality;
+	public static final field OPTIMAL Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/RecordingQuality;
+	public static final field SILENT Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/RecordingQuality;
+	public static final field TOO_SHORT Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/RecordingQuality;
+	public final fun getCanConfirm ()Z
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/RecordingQuality;
+	public static fun values ()[Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/RecordingQuality;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/RecordingQuality$Companion {
+	public final fun of (Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/AudioMetrics;)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/RecordingQuality;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/SpeechCleaner {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/SpeechCleaner$Companion;
+	public static final field METHOD Ljava/lang/String;
+	public static final field METHOD_VERSION Ljava/lang/String;
+	public fun <init> ()V
+	public fun <init> (Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/SpeechCleaner$Options;Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/NoiseReducer;)V
+	public synthetic fun <init> (Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/SpeechCleaner$Options;Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/NoiseReducer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun clean ([FII)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/CleanedAudio;
+	public static synthetic fun clean$default (Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/SpeechCleaner;[FIIILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/CleanedAudio;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/SpeechCleaner$Companion {
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/SpeechCleaner$Options {
+	public fun <init> ()V
+	public fun <init> (DLjava/lang/Double;IZID)V
+	public synthetic fun <init> (DLjava/lang/Double;IZIDILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()D
+	public final fun component2 ()Ljava/lang/Double;
+	public final fun component3 ()I
+	public final fun component4 ()Z
+	public final fun component5 ()I
+	public final fun component6 ()D
+	public final fun copy (DLjava/lang/Double;IZID)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/SpeechCleaner$Options;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/SpeechCleaner$Options;DLjava/lang/Double;IZIDILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/SpeechCleaner$Options;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getHighPassHz ()D
+	public final fun getHumHarmonics ()I
+	public final fun getHumHz ()Ljava/lang/Double;
+	public final fun getTargetPeakDbfs ()D
+	public final fun getTrimMarginMs ()I
+	public final fun getTrimSilence ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/Stft {
+	public fun <init> ()V
+	public fun <init> (II)V
+	public synthetic fun <init> (IIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getBins ()I
+	public final fun getFrameSize ()I
+	public final fun getHopSize ()I
+	public final fun powerFrames ([F)Ljava/util/List;
+	public final fun processFrames ([FLmx/edu/orizaba/nahuatlcorpus/shared/dsp/Stft$FrameProcessor;)[F
+}
+
+public abstract interface class mx/edu/orizaba/nahuatlcorpus/shared/dsp/Stft$FrameProcessor {
+	public abstract fun gains (I[D)[D
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/VoiceActivity {
+	public static final field INSTANCE Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/VoiceActivity;
+	public final fun estimateSnrDb ([FI)D
+	public final fun speechRegion ([FI)Lkotlin/ranges/IntRange;
+}
+
 public abstract interface class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure {
 	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ApiFailure$Companion;
 }
