@@ -1,8 +1,8 @@
 # nahuatl-shared
 
 Kotlin Multiplatform contracts and validation shared by the Náhuatl collector and
-the recording service. See [the shared-library plan](docs/PLAN-shared-library.md)
-for supported targets and consumer integration.
+the recording service. Targets: JVM 21, Android (minSdk 26) and iOS (arm64, simulator).
+Published to GitHub Packages as `mx.edu.orizaba.nahuatlcorpus:nahuatl-shared`.
 
 ## Shared core API
 
