@@ -2,6 +2,7 @@ package mx.edu.orizaba.nahuatlcorpus.shared.dsp
 
 import kotlin.math.abs
 import kotlin.math.log10
+import kotlin.math.pow
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.sqrt
@@ -61,6 +62,7 @@ public object VoiceActivity {
     private const val SPEECH_ABOVE_FLOOR_DB = 10.0
     private const val NOISE_PERCENTILE = 0.2
     private const val SPEECH_PERCENTILE = 0.7
+    private const val MIN_SPEECH_FRAMES = 10
 
     /**
      * Sample index range from the first to the last frame whose energy is at least 10 dB above
@@ -78,11 +80,19 @@ public object VoiceActivity {
         return (first * frame)..min(samples.lastIndex, (last + 1) * frame - 1)
     }
 
-    /** Speech-to-noise estimate: 70th vs 20th percentile of 10 ms frame energies, in dB. */
+    /**
+     * Speech-to-noise estimate in dB against the noise floor (20th percentile of 10 ms frame energies).
+     * The speech level is the larger of the 70th percentile frame and the power mean of the frames
+     * detected as speech, so a short word inside a mostly quiet take is still measured by its own level.
+     */
     public fun estimateSnrDb(samples: FloatArray, sampleRate: Int): Double {
         val energies = frameEnergiesDb(samples, sampleRate)
         if (energies.isEmpty()) return 0.0
-        return max(0.0, percentile(energies, SPEECH_PERCENTILE) - percentile(energies, NOISE_PERCENTILE))
+        val floor = percentile(energies, NOISE_PERCENTILE)
+        val speech = energies.filter { it >= floor + SPEECH_ABOVE_FLOOR_DB }
+        val speechLevel = if (speech.size < MIN_SPEECH_FRAMES) Double.NEGATIVE_INFINITY
+        else 10 * log10(speech.sumOf { 10.0.pow(it / 10) } / speech.size)
+        return max(0.0, max(percentile(energies, SPEECH_PERCENTILE), speechLevel) - floor)
     }
 
     internal fun frameLength(sampleRate: Int): Int = max(1, sampleRate * FRAME_MS / 1000)

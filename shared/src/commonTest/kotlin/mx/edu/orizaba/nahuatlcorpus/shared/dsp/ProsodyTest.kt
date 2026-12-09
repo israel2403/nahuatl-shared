@@ -110,6 +110,18 @@ class ProsodyTest {
     }
 
     @Test
+    fun aShortWordInAQuietTakeIsNotLabelledNoisy() {
+        // About 0.8 s of speech inside a 5 s take, 40 dB above a quiet room.
+        val word = Signals.voiced(1.3, leadSilence = 0.5).copyOf(rate * 5)
+        val take = Signals.withNoise(word, 40.0)
+
+        val metrics = AudioMetrics.of(take, rate)
+
+        metrics.snrDb shouldBe (40.0 plusOrMinus 8.0)
+        RecordingQuality.of(metrics) shouldNotBe RecordingQuality.NOISY
+    }
+
+    @Test
     fun stylesFollowTheTakeOrderAndParse() {
         (1..3).map { TakeStyle.forTake(requireNotNull(TakeNumber.of(it).getOrNull())) } shouldBe
             listOf(TakeStyle.NORMAL, TakeStyle.SLOWER, TakeStyle.EXPRESSIVE)
