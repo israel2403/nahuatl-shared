@@ -10,6 +10,7 @@ import mx.edu.orizaba.nahuatlcorpus.shared.domain.ContributionStatus
 import mx.edu.orizaba.nahuatlcorpus.shared.domain.Role
 import mx.edu.orizaba.nahuatlcorpus.shared.domain.Sha256
 import mx.edu.orizaba.nahuatlcorpus.shared.domain.TakeNumber
+import mx.edu.orizaba.nahuatlcorpus.shared.domain.TakeStyle
 import mx.edu.orizaba.nahuatlcorpus.shared.domain.TranslationState
 import mx.edu.orizaba.nahuatlcorpus.shared.domain.UserId
 import mx.edu.orizaba.nahuatlcorpus.shared.jsonapi.ErrorCode
@@ -61,6 +62,7 @@ public data class ContributionAttributes(
  * @property clipped Whether clipping was detected.
  * @property uploadedAt Upload time in ISO-8601 UTC.
  * @property cleaned Information about the cleaned version.
+ * @property style How the contributor was asked to say the take; null for takes stored before styles existed.
  */
 @Serializable
 public data class TakeAttributes(
@@ -72,6 +74,7 @@ public data class TakeAttributes(
     val clipped: Boolean,
     val uploadedAt: String,
     val cleaned: CleanedTakeAttributes? = null,
+    val style: TakeStyle? = null,
 )
 
 /** Cleaning metadata. @property status Processing state. @property method Cleaning algorithm.

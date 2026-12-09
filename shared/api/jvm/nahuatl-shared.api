@@ -176,8 +176,8 @@ public final class mx/edu/orizaba/nahuatlcorpus/shared/api/SessionAttributes$Com
 
 public final class mx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes {
 	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes$Companion;
-	public fun <init> (ILjava/lang/String;JIDZLjava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;)V
-	public synthetic fun <init> (ILjava/lang/String;JIDZLjava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (ILjava/lang/String;JIDZLjava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TakeStyle;)V
+	public synthetic fun <init> (ILjava/lang/String;JIDZLjava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TakeStyle;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()I
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()J
@@ -186,8 +186,9 @@ public final class mx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes {
 	public final fun component6 ()Z
 	public final fun component7 ()Ljava/lang/String;
 	public final fun component8 ()Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;
-	public final fun copy (ILjava/lang/String;JIDZLjava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes;
-	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes;ILjava/lang/String;JIDZLjava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes;
+	public final fun component9 ()Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TakeStyle;
+	public final fun copy (ILjava/lang/String;JIDZLjava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TakeStyle;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes;ILjava/lang/String;JIDZLjava/lang/String;Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TakeStyle;ILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getCleaned ()Lmx/edu/orizaba/nahuatlcorpus/shared/api/CleanedTakeAttributes;
 	public final fun getClipped ()Z
@@ -196,6 +197,7 @@ public final class mx/edu/orizaba/nahuatlcorpus/shared/api/TakeAttributes {
 	public final fun getPeakDbfs ()D
 	public final fun getSampleRate ()I
 	public final fun getSha256 ()Ljava/lang/String;
+	public final fun getStyle ()Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TakeStyle;
 	public final fun getUploadedAt ()Ljava/lang/String;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
@@ -515,6 +517,22 @@ public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/TakeNumber$Compani
 	public final fun of (I)Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/Outcome;
 }
 
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/TakeStyle : java/lang/Enum {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TakeStyle$Companion;
+	public static final field EXPRESSIVE Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TakeStyle;
+	public static final field NORMAL Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TakeStyle;
+	public static final field SLOWER Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TakeStyle;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TakeStyle;
+	public static fun values ()[Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TakeStyle;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/TakeStyle$Companion {
+	public final fun forTake-Q3xPuyQ (I)Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TakeStyle;
+	public final fun parse (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TakeStyle;
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public final class mx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState : java/lang/Enum {
 	public static final field COMPLETE Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState;
 	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TranslationState$Companion;
@@ -654,6 +672,28 @@ public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/Pcm16 {
 	public final fun toFloat ([S)[F
 }
 
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/Prosody {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/Prosody$Companion;
+	public fun <init> (JLjava/lang/Double;Ljava/lang/Double;I)V
+	public final fun component1 ()J
+	public final fun component2 ()Ljava/lang/Double;
+	public final fun component3 ()Ljava/lang/Double;
+	public final fun component4 ()I
+	public final fun copy (JLjava/lang/Double;Ljava/lang/Double;I)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/Prosody;
+	public static synthetic fun copy$default (Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/Prosody;JLjava/lang/Double;Ljava/lang/Double;IILjava/lang/Object;)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/Prosody;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getMedianPitchHz ()Ljava/lang/Double;
+	public final fun getPitchRangeSemitones ()Ljava/lang/Double;
+	public final fun getSpeechMs ()J
+	public final fun getVoicedFrames ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/Prosody$Companion {
+	public final fun of ([FI)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/Prosody;
+}
+
 public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/RecordingQuality : java/lang/Enum {
 	public static final field ACCEPTABLE Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/RecordingQuality;
 	public static final field CLIPPED Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/RecordingQuality;
@@ -723,6 +763,23 @@ public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/Stft {
 
 public abstract interface class mx/edu/orizaba/nahuatlcorpus/shared/dsp/Stft$FrameProcessor {
 	public abstract fun gains (I[D)[D
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/TakeVariation : java/lang/Enum {
+	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/TakeVariation$Companion;
+	public static final field DISTINCT Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/TakeVariation;
+	public static final field MIN_PITCH_SHIFT_SEMITONES D
+	public static final field MIN_RANGE_CHANGE_SEMITONES D
+	public static final field MIN_SLOWER_RATIO D
+	public static final field TOO_SIMILAR Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/TakeVariation;
+	public static final field UNKNOWN Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/TakeVariation;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/TakeVariation;
+	public static fun values ()[Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/TakeVariation;
+}
+
+public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/TakeVariation$Companion {
+	public final fun of (Lmx/edu/orizaba/nahuatlcorpus/shared/domain/TakeStyle;Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/Prosody;Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/Prosody;)Lmx/edu/orizaba/nahuatlcorpus/shared/dsp/TakeVariation;
 }
 
 public final class mx/edu/orizaba/nahuatlcorpus/shared/dsp/VoiceActivity {
