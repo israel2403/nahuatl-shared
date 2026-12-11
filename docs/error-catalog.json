@@ -55,6 +55,21 @@
         "title": "Invalid state transition"
     },
     {
+        "code": "CONTRIBUTION_NOT_SENT",
+        "status": 409,
+        "title": "Contribution not sent"
+    },
+    {
+        "code": "TAKE_ALREADY_REVIEWED",
+        "status": 409,
+        "title": "Take already reviewed"
+    },
+    {
+        "code": "CORRECTION_NEEDS_INCORRECT_TAKE",
+        "status": 409,
+        "title": "Correction needs an incorrect take"
+    },
+    {
         "code": "UNSUPPORTED_MEDIA_TYPE",
         "status": 415,
         "title": "Unsupported media type"
@@ -168,6 +183,11 @@
         "code": "ROLE_ASSIGNMENT_FORBIDDEN",
         "status": 403,
         "title": "Role assignment forbidden"
+    },
+    {
+        "code": "SELF_REVIEW_FORBIDDEN",
+        "status": 403,
+        "title": "Self review forbidden"
     },
     {
         "code": "CLIENT_ID_NOT_SUPPORTED",
