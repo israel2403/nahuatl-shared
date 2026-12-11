@@ -34,6 +34,12 @@ public enum class ErrorCode(public val httpStatus: Int, public val title: String
     VERSION_CONFLICT(409, "Version conflict"),
     /** Invalid state transition. */
     INVALID_STATE_TRANSITION(409, "Invalid state transition"),
+    /** Contribution not sent yet. */
+    CONTRIBUTION_NOT_SENT(409, "Contribution not sent"),
+    /** Take already reviewed. */
+    TAKE_ALREADY_REVIEWED(409, "Take already reviewed"),
+    /** A correction can only be requested for an incorrect take. */
+    CORRECTION_NEEDS_INCORRECT_TAKE(409, "Correction needs an incorrect take"),
     /** Unsupported media type. */
     UNSUPPORTED_MEDIA_TYPE(415, "Unsupported media type"),
     /** Not acceptable. */
@@ -80,6 +86,8 @@ public enum class ErrorCode(public val httpStatus: Int, public val title: String
     INSUFFICIENT_ROLE(403, "Insufficient role"),
     /** Role assignment forbidden. */
     ROLE_ASSIGNMENT_FORBIDDEN(403, "Role assignment forbidden"),
+    /** A specialist cannot review their own contribution. */
+    SELF_REVIEW_FORBIDDEN(403, "Self review forbidden"),
     /** Client id not supported. */
     CLIENT_ID_NOT_SUPPORTED(403, "Client id not supported"),
     /** Resource not found. */

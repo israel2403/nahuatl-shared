@@ -889,6 +889,8 @@ public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode : java/
 	public static final field AUDIO_TOO_SHORT Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
 	public static final field AUTHENTICATION_REQUIRED Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
 	public static final field CLIENT_ID_NOT_SUPPORTED Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field CONTRIBUTION_NOT_SENT Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field CORRECTION_NEEDS_INCORRECT_TAKE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
 	public static final field Companion Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode$Companion;
 	public static final field DIGEST_MISMATCH Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
 	public static final field DIGEST_REQUIRED Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
@@ -912,8 +914,10 @@ public final class mx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode : java/
 	public static final field RESOURCE_NOT_FOUND Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
 	public static final field RESOURCE_TYPE_CONFLICT Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
 	public static final field ROLE_ASSIGNMENT_FORBIDDEN Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field SELF_REVIEW_FORBIDDEN Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
 	public static final field SERVICE_UNAVAILABLE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
 	public static final field TAKES_INCOMPLETE Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
+	public static final field TAKE_ALREADY_REVIEWED Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
 	public static final field TOO_MANY_LOGIN_ATTEMPTS Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
 	public static final field TOO_MANY_REQUESTS Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
 	public static final field UNKNOWN_CATEGORY Lmx/edu/orizaba/nahuatlcorpus/shared/jsonapi/ErrorCode;
