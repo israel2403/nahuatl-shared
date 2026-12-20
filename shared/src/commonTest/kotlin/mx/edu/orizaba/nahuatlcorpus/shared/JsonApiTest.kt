@@ -131,4 +131,15 @@ class JsonApiTest {
         assertEquals(2, success.getOrNull())
         assertNull(failure.getOrNull())
     }
+
+    @Test
+    fun onePhoneAndUpdateCodesAreClassifiedWithTheirDetails() {
+        val meta = buildJsonObject { put("deviceName", "Moto G"); put("pendingUploads", 3) }
+        val inUse = JsonApiDocument(errors = listOf(ErrorObject(code = "DEVICE_IN_USE", meta = meta)))
+        assertEquals(ApiFailure.Conflict(ErrorCode.DEVICE_IN_USE, meta), ApiFailure.from(409, inUse, null))
+        val ended = JsonApiDocument(errors = listOf(ErrorObject(code = "UPLOAD_PERIOD_ENDED")))
+        assertEquals(ApiFailure.Forbidden(ErrorCode.UPLOAD_PERIOD_ENDED), ApiFailure.from(403, ended, null))
+        val update = JsonApiDocument(errors = listOf(ErrorObject(code = "APP_UPDATE_REQUIRED")))
+        assertEquals(ApiFailure.Unexpected(426, ErrorCode.APP_UPDATE_REQUIRED), ApiFailure.from(426, update, null))
+    }
 }

@@ -70,6 +70,11 @@
         "title": "Correction needs an incorrect take"
     },
     {
+        "code": "DEVICE_IN_USE",
+        "status": 409,
+        "title": "Device in use"
+    },
+    {
         "code": "UNSUPPORTED_MEDIA_TYPE",
         "status": 415,
         "title": "Unsupported media type"
@@ -180,6 +185,11 @@
         "title": "Insufficient role"
     },
     {
+        "code": "UPLOAD_PERIOD_ENDED",
+        "status": 403,
+        "title": "Upload period ended"
+    },
+    {
         "code": "ROLE_ASSIGNMENT_FORBIDDEN",
         "status": 403,
         "title": "Role assignment forbidden"
@@ -198,6 +208,11 @@
         "code": "RESOURCE_NOT_FOUND",
         "status": 404,
         "title": "Resource not found"
+    },
+    {
+        "code": "APP_UPDATE_REQUIRED",
+        "status": 426,
+        "title": "App update required"
     },
     {
         "code": "TOO_MANY_REQUESTS",
