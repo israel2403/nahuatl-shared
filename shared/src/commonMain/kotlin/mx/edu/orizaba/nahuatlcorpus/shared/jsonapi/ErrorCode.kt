@@ -40,6 +40,8 @@ public enum class ErrorCode(public val httpStatus: Int, public val title: String
     TAKE_ALREADY_REVIEWED(409, "Take already reviewed"),
     /** A correction can only be requested for an incorrect take. */
     CORRECTION_NEEDS_INCORRECT_TAKE(409, "Correction needs an incorrect take"),
+    /** The account is signed in on another phone; meta names it (deviceName, lastSeenAt, pendingUploads). */
+    DEVICE_IN_USE(409, "Device in use"),
     /** Unsupported media type. */
     UNSUPPORTED_MEDIA_TYPE(415, "Unsupported media type"),
     /** Not acceptable. */
@@ -84,6 +86,8 @@ public enum class ErrorCode(public val httpStatus: Int, public val title: String
     ACCOUNT_DISABLED(403, "Account disabled"),
     /** Insufficient role. */
     INSUFFICIENT_ROLE(403, "Insufficient role"),
+    /** A freed phone may no longer send its recordings (90 days passed, or it was marked stolen). */
+    UPLOAD_PERIOD_ENDED(403, "Upload period ended"),
     /** Role assignment forbidden. */
     ROLE_ASSIGNMENT_FORBIDDEN(403, "Role assignment forbidden"),
     /** A specialist cannot review their own contribution. */
@@ -92,6 +96,8 @@ public enum class ErrorCode(public val httpStatus: Int, public val title: String
     CLIENT_ID_NOT_SUPPORTED(403, "Client id not supported"),
     /** Resource not found. */
     RESOURCE_NOT_FOUND(404, "Resource not found"),
+    /** The app is older than the minimum version; meta.minVersionCode says which one is needed. */
+    APP_UPDATE_REQUIRED(426, "App update required"),
     /** Too many requests. */
     TOO_MANY_REQUESTS(429, "Too many requests"),
     /** Too many login attempts. */
